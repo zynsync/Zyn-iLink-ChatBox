@@ -2,8 +2,10 @@
 
 # 🚀 Zyn iLink ChatBox
 ⭐如果觉得不错，求给个Star支持一下😭⭐
-注：程序不会上传任何数据到 作者的云端或平台账号
-**强大的微信iLink客户端**
+-
+* 注：程序不会上传任何数据到 作者的云端或平台账号
+-
+# 强大的微信iLink客户端
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.7+-green.svg)](https://www.python.org/)
